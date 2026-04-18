@@ -3,9 +3,9 @@
 ### HU01
 | Elemento | Descripción |
 | :--- | :--- |
-| Nombre | Editar Perfil |
-| Resumen |Como usuario quiero actualizar mi información para mantener mis datos correctos  |
-| Criterios de Aceptación | • Permite modificar datos personales <br> • Valida campos obligatorios <br> • Guarda cambios correctamente <br> • Muestra mensaje de confirmación que los datos se han actualizado correctamente <br> • Refleja cambios en el perfi |
+| Nombre | Agendar Prueba convivencia |
+| Resumen |Como usuario quiero buscar mascotas por tipo, edad o tamaño para encontrar una que se adapte a mis preferencias|
+| Criterios de Aceptación | • El sistema muestra un botón para agendar la prueba desde el perfil de la mascota <br> • El usuario puede seleccionar una fecha disponible en un calendario <br> • El usuario puede seleccionar una hora disponible <br> • El sistema valida que la fecha y hora estén disponibles <br> • El usuario puede confirmar la solicitud de la prueba <br> • El sistema muestra un mensaje de confirmación al agendar <br> • La prueba de convivencia queda registrada en el sistema <br> • El usuario puede visualizar la prueba agendada en su perfil o historial |
 | Mockup| |
 
 ### HU02
