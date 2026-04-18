@@ -14,7 +14,7 @@
 | Nombre | Comentar Refugio|
 | Resumen | Como usuario quiero agregar comentarios a un refugio para compartir mi experiencia con otros usuarios |
 | Criterios de Aceptación | • El sistema muestra una sección de comentarios en el perfil del refugio <br> • El usuario puede escribir un comentario en un campo de texto <br> • El sistema valida que el comentario no esté vacío <br> • El usuario puede enviar el comentario mediante un botón <br> • El sistema muestra un mensaje de confirmación al publica <br> • El comentario aparece en la lista de comentarios del refugio |
-| Mockup| |
+| Mockup| >|
 
 ### HU03
 | Elemento | Descripción |
