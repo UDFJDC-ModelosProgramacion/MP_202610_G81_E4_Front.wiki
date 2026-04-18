@@ -6,7 +6,7 @@
 | Nombre | Agendar Prueba convivencia |
 | Resumen |Como usuario quiero buscar mascotas por tipo, edad o tamaño para encontrar una que se adapte a mis preferencias|
 | Criterios de Aceptación | • El sistema muestra un botón para agendar la prueba desde el perfil de la mascota <br> • El usuario puede seleccionar una fecha disponible en un calendario <br> • El usuario puede seleccionar una hora disponible <br> • El sistema valida que la fecha y hora estén disponibles <br> • El usuario puede confirmar la solicitud de la prueba <br> • El sistema muestra un mensaje de confirmación al agendar <br> • La prueba de convivencia queda registrada en el sistema <br> • El usuario puede visualizar la prueba agendada en su perfil o historial |
-| Mockup| |
+| Mockup|<img width="165" height="292" alt="image" src="https://github.com/user-attachments/assets/c5a47596-6e70-49ca-8bcf-cfbaeaa9862f" />|
 
 ### HU02
 | Elemento | Descripción |
