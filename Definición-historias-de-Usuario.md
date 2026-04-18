@@ -3,6 +3,6 @@
  
 | ID | Nombre | Resumen | Detallada | Revisada |
 | ------ | ------ | ------ | ------ | ------ | 
-| HU01 | Registrar Usuario|  Como usuario quiero registrarme en la plataforma para acceder a sus funcionalidades  | Persona 1 | Persona 2 |
-| HU02 | Iniciar Sesión| Como usuario quiero iniciar sesión para acceder a mi cuenta  |Persona 1 | Persona 2 |
-| HU03 | Editar Perfil | Como usuario quiero actualizar mi información para mantener mis datos correctos |Persona 1 | Persona 2 |
+| HU01 | Editar perfil| Como usuario quiero actualizar mi información para mantener mis datos correctos | Persona 1 | Persona 2 |
+| HU02 | Comentar Refugio| Como usuario quiero agregar comentarios a un refugio para compartir mi experiencia con otros usuarios  |Persona 1 | Persona 2 |
+| HU03 | Búsqueda de mascotas | Como usuario quiero buscar mascotas por tipo, edad o tamaño para encontrar una que se adapte a mis preferencias |Persona 1 | Persona 2 |
