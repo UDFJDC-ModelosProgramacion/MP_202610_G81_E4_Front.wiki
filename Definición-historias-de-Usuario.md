@@ -1,4 +1,4 @@
-### MODULO USUARIO:
+### MODULO USUARIO
 **Encargado:** Juliana Sofia Lopez
  
 | ID | Nombre | Resumen | Detallada | Revisada |
