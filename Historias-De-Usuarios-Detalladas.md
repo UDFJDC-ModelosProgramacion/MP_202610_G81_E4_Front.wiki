@@ -32,7 +32,9 @@
 | Nombre | Registro de Refugio |
 | Resumen |Como administrador, quiero dar de alta nuevos refugios para integrarlos al sistema.|
 | Criterios de Aceptación | • El sistema Permite ingresar nombre, dirección y contacto <br> • El sistema valida campos obligatorios <br> • El sistema Guarda el refugio <br> • El sistema muestra confirmación de la existencia del refugio <br> • El sistema muestra un listado de todos los refugios correctamente guardados |
-| Mockup| |
+| Mockup| 
+<img width="1024" height="575" alt="HU04" src="https://github.com/user-attachments/assets/8ac260f1-17f1-4572-be0d-c2489edecfe0" />
+ |
 
 ### HU05
 | Elemento | Descripción |
