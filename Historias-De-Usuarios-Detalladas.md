@@ -33,7 +33,7 @@
 | Nombre | Registro de mascota |
 | Resumen | Como administrador de refugio quiero registrar nuevas mascotas en el sistema para ponerlas disponibles para adopción |
 | Criterios de Aceptación | • El sistema muestra un formulario para registrar una mascota <br> • El administrador puede ingresar nombre, especie, raza, edad y estado <br> • El sistema valida que el nombre no esté vacío <br> • El sistema valida que el estado sea válido (AVAILABLE, ADOPTED, PENDING) <br> • El usuario puede guardar la información mediante un botón <br> • El sistema almacena la mascota en la base de datos <br> • El sistema muestra un mensaje de confirmación al registrar la mascota |
-| Mockup |<img width="444" height="672" alt="img1" src="https://github.com/user-attachments/assets/8e66199d-93f9-47ad-ab85-2040256c32eb" />
+| Mockup |<img width="300" height="528" alt="img1" src="https://github.com/user-attachments/assets/8e66199d-93f9-47ad-ab85-2040256c32eb" />
   |
 
 ---
@@ -44,7 +44,7 @@
 | Nombre | Listar mascotas |
 | Resumen | Como usuario quiero visualizar el listado de mascotas disponibles para explorar opciones de adopción |
 | Criterios de Aceptación | • El sistema muestra una lista de mascotas disponibles <br> • Cada mascota muestra información básica (nombre, especie, edad, estado) <br> • El usuario puede desplazarse por la lista de mascotas <br> • El sistema permite visualizar múltiples mascotas en formato de tarjetas o lista <br> • Si no hay mascotas disponibles, el sistema muestra un mensaje informativo |
-| Mockup |  | <img width="485" height="680" alt="img2" src="https://github.com/user-attachments/assets/f96316cd-b8db-4b61-8f74-3a3b9d4fcc2c" /> |
+| Mockup | <img width="300" height="495" alt="img2" src="https://github.com/user-attachments/assets/f96316cd-b8db-4b61-8f74-3a3b9d4fcc2c" /> |
 
 ---
 
@@ -54,7 +54,7 @@
 | Nombre | Ver detalle de mascota |
 | Resumen | Como usuario quiero consultar la información detallada de una mascota para conocer sus características antes de adoptarla |
 | Criterios de Aceptación | • El sistema permite seleccionar una mascota desde la lista <br> • El sistema muestra la información completa de la mascota (nombre, especie, raza, edad, estado, descripción) <br> • El sistema muestra información adicional relevante si existe <br> • El sistema permite volver al listado de mascotas <br> • Si la mascota no existe, el sistema muestra un mensaje de error |
-| Mockup | <img width="431" height="665" alt="img3" src="https://github.com/user-attachments/assets/f88b2f5b-892f-4415-9313-6bd77adad7e4" /> |
+| Mockup | <img width="300" height="534" alt="img3" src="https://github.com/user-attachments/assets/f88b2f5b-892f-4415-9313-6bd77adad7e4" /> |
 
 ### MODULO ADOPCIONES / ADMINISTRACION
 **Encargado:** Sebastian Castañeda Bello
