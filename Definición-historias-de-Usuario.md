@@ -21,9 +21,9 @@
  
 | ID   | Nombre                      | Resumen                                                                 | Detallada | Revisada |
 |------|----------------------------|-------------------------------------------------------------------------|-----------|----------|
-| HU07 | Registro de mascota        | Como administrador de refugio quiero registrar nuevas mascotas en el sistema para ponerlas disponibles para adopción | Persona X | Persona Y |
-| HU08 | Listar mascotas            | Como usuario quiero visualizar el listado de mascotas disponibles para explorar opciones de adopción | Persona X | Persona Y |
-| HU09 | Ver detalle de mascota     | Como usuario quiero consultar la información detallada de una mascota para conocer sus características antes de adoptarla | Persona X | Persona Y |
+| HU07 | Registro de mascota        | Como administrador de refugio quiero registrar nuevas mascotas en el sistema para ponerlas disponibles para adopción | Persona 3 | Persona Y |
+| HU08 | Listar mascotas            | Como usuario quiero visualizar el listado de mascotas disponibles para explorar opciones de adopción | Persona 3 | Persona Y |
+| HU09 | Ver detalle de mascota     | Como usuario quiero consultar la información detallada de una mascota para conocer sus características antes de adoptarla | Persona 3 | Persona Y |
 
 ### MODULO ADOPCIONES / ADMINISTRADOR
 **Encargado:** Sebastian Castañeda Bello
