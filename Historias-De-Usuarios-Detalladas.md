@@ -32,7 +32,7 @@
 | Nombre | Registro de Refugio |
 | Resumen |Como administrador, quiero dar de alta nuevos refugios para integrarlos al sistema.|
 | Criterios de Aceptación | • El sistema Permite ingresar nombre, dirección y contacto <br> • El sistema valida campos obligatorios <br> • El sistema Guarda el refugio <br> • El sistema muestra confirmación de la existencia del refugio <br> • El sistema muestra un listado de todos los refugios correctamente guardados |
-| Mockup| |
+| Mockup|  |
 
 ### HU05
 | Elemento | Descripción |
@@ -40,7 +40,9 @@
 | Nombre | Gestión de Directorio |
 | Resumen |Como administrador, quiero visualizar el listado de refugios para gestionar la red de apoyo.|
 | Criterios de Aceptación | • El sistema permite ingresar nombre, dirección y contacto <br> • El sistema valida campos obligatorios <br> • El sistema permite buscar refugios específicos por nombre mediante una barra de búsqueda. <br> • El directorio incluye un botón o enlace por cada registro para acceder a la edición o eliminación.<br> • En el sistema los datos se cargan de forma organizada y legible. |
-| Mockup| |
+| Mockup| 
+<img width="1587" height="2245" alt="Diseño sin título (1)" src="https://github.com/user-attachments/assets/073badbc-66d4-437d-8c97-2214e0cfe27d" />
+|
 
 ### HU06
 | Elemento | Descripción |
@@ -48,7 +50,9 @@
 | Nombre | Perfil Público del Refugio |
 | Resumen |Como usuario, quiero consultar la ficha técnica de un refugio para contactarlos.|
 | Criterios de Aceptación | • El sistema permite ingresar nombre, dirección y contacto <br> • El sistema valida campos obligatorios <br> • El sistema incluye una sección o galería con las mascotas asociadas a ese refugio en particular. <br> •El diseño del sistema es responsivo y permite volver fácilmente al listado general..<br> • En el sistema los datos se presentan en un formato de "solo lectura" para el usuario final. |
-| Mockup| |
+| Mockup| 
+<img width="1587" height="2245" alt="Diseño sin título" src="https://github.com/user-attachments/assets/0c185ac7-1f1b-4d65-ba6e-56f2936eb16c" />
+|
 
 ### MODULO MASCOTAS
 **Encargado:** Javier Rodríguez
