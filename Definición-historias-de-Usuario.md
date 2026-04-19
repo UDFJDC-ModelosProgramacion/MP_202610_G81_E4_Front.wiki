@@ -16,6 +16,15 @@
 | HU05 | Gestión de Directorio | Como administrador quiero visualizar el listado de refugios para gestionar la red de apoyo. |Persona 2 | Persona 3 |
 | HU06 | Perfil Público del Refugio | Como usuario quiero consultar la ficha técnica de un refugio para contactarlos. |Persona 2 | Persona 3 |
 
+### MODULO MASCOTAS
+**Encargado:** Javier Rodríguez
+ 
+| ID   | Nombre                      | Resumen                                                                 | Detallada | Revisada |
+|------|----------------------------|-------------------------------------------------------------------------|-----------|----------|
+| HU07 | Registro de mascota        | Como administrador de refugio quiero registrar nuevas mascotas en el sistema para ponerlas disponibles para adopción | Persona X | Persona Y |
+| HU08 | Listar mascotas            | Como usuario quiero visualizar el listado de mascotas disponibles para explorar opciones de adopción | Persona X | Persona Y |
+| HU09 | Ver detalle de mascota     | Como usuario quiero consultar la información detallada de una mascota para conocer sus características antes de adoptarla | Persona X | Persona Y |
+
 ### MODULO ADOPCIONES / ADMINISTRADOR
 **Encargado:** Sebastian Castañeda Bello
  
