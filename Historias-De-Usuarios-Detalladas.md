@@ -24,6 +24,37 @@
 | Criterios de Aceptación | • El sistema muestra una barra de búsqueda para ingresar criterios <br> • El usuario puede buscar por tipo de mascota (perro, gato, etc.) <br> • El usuario puede buscar por rango de edad <br> • El usuario puede buscar por tamaño (pequeño, mediano, grande) <br> • Al realizar la búsqueda, el sistema muestra una lista de mascotas que coinciden <br> • Si no hay resultados, el sistema muestra un mensaje indicando que no se encontraron mascotas|
 | Mockup|<img width="513" height="350" alt="image" src="https://github.com/user-attachments/assets/1a91322e-72cf-4d83-89a2-7e5621661d9a" />|
 
+### MODULO MASCOTAS
+**Encargado:** Javier Rodríguez
+
+### HU07
+| Elemento | Descripción |
+| :--- | :--- |
+| Nombre | Registro de mascota |
+| Resumen | Como administrador de refugio quiero registrar nuevas mascotas en el sistema para ponerlas disponibles para adopción |
+| Criterios de Aceptación | • El sistema muestra un formulario para registrar una mascota <br> • El administrador puede ingresar nombre, especie, raza, edad y estado <br> • El sistema valida que el nombre no esté vacío <br> • El sistema valida que el estado sea válido (AVAILABLE, ADOPTED, PENDING) <br> • El usuario puede guardar la información mediante un botón <br> • El sistema almacena la mascota en la base de datos <br> • El sistema muestra un mensaje de confirmación al registrar la mascota |
+| Mockup | <img width="300" height="200" alt="image" src="https://via.placeholder.com/300x200?text=Registro+Mascota" /> |
+
+---
+
+### HU08
+| Elemento | Descripción |
+| :--- | :--- |
+| Nombre | Listar mascotas |
+| Resumen | Como usuario quiero visualizar el listado de mascotas disponibles para explorar opciones de adopción |
+| Criterios de Aceptación | • El sistema muestra una lista de mascotas disponibles <br> • Cada mascota muestra información básica (nombre, especie, edad, estado) <br> • El usuario puede desplazarse por la lista de mascotas <br> • El sistema permite visualizar múltiples mascotas en formato de tarjetas o lista <br> • Si no hay mascotas disponibles, el sistema muestra un mensaje informativo |
+| Mockup | <img width="300" height="200" alt="image" src="https://via.placeholder.com/300x200?text=Lista+Mascotas" /> |
+
+---
+
+### HU09
+| Elemento | Descripción |
+| :--- | :--- |
+| Nombre | Ver detalle de mascota |
+| Resumen | Como usuario quiero consultar la información detallada de una mascota para conocer sus características antes de adoptarla |
+| Criterios de Aceptación | • El sistema permite seleccionar una mascota desde la lista <br> • El sistema muestra la información completa de la mascota (nombre, especie, raza, edad, estado, descripción) <br> • El sistema muestra información adicional relevante si existe <br> • El sistema permite volver al listado de mascotas <br> • Si la mascota no existe, el sistema muestra un mensaje de error |
+| Mockup | <img width="300" height="200" alt="image" src="https://via.placeholder.com/300x200?text=Detalle+Mascota" /> |
+
 ### MODULO ADOPCIONES / ADMINISTRACION
 **Encargado:** Sebastian Castañeda Bello
 ### HU10
