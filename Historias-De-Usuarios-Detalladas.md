@@ -24,6 +24,32 @@
 | Criterios de Aceptación | • El sistema muestra una barra de búsqueda para ingresar criterios <br> • El usuario puede buscar por tipo de mascota (perro, gato, etc.) <br> • El usuario puede buscar por rango de edad <br> • El usuario puede buscar por tamaño (pequeño, mediano, grande) <br> • Al realizar la búsqueda, el sistema muestra una lista de mascotas que coinciden <br> • Si no hay resultados, el sistema muestra un mensaje indicando que no se encontraron mascotas|
 | Mockup|<img width="513" height="350" alt="image" src="https://github.com/user-attachments/assets/1a91322e-72cf-4d83-89a2-7e5621661d9a" />|
 
+### MODULO REFUGIO
+**Encargado:** Lucero Riaño Gómez 
+### HU04
+| Elemento | Descripción |
+| :--- | :--- |
+| Nombre | Registro de Refugio |
+| Resumen |Como administrador, quiero dar de alta nuevos refugios para integrarlos al sistema.|
+| Criterios de Aceptación | • El sistema Permite ingresar nombre, dirección y contacto <br> • El sistema valida campos obligatorios <br> • El sistema Guarda el refugio <br> • El sistema muestra confirmación de la existencia del refugio <br> • El sistema muestra un listado de todos los refugios correctamente guardados |
+| Mockup| |
+
+### HU05
+| Elemento | Descripción |
+| :--- | :--- |
+| Nombre | Gestión de Directorio |
+| Resumen |Como administrador, quiero visualizar el listado de refugios para gestionar la red de apoyo.|
+| Criterios de Aceptación | • El sistema permite ingresar nombre, dirección y contacto <br> • El sistema valida campos obligatorios <br> • El sistema permite buscar refugios específicos por nombre mediante una barra de búsqueda. <br> • El directorio incluye un botón o enlace por cada registro para acceder a la edición o eliminación.<br> • En el sistema los datos se cargan de forma organizada y legible. |
+| Mockup| |
+
+### HU06
+| Elemento | Descripción |
+| :--- | :--- |
+| Nombre | Perfil Público del Refugio |
+| Resumen |Como usuario, quiero consultar la ficha técnica de un refugio para contactarlos.|
+| Criterios de Aceptación | • El sistema permite ingresar nombre, dirección y contacto <br> • El sistema valida campos obligatorios <br> • El sistema incluye una sección o galería con las mascotas asociadas a ese refugio en particular. <br> •El diseño del sistema es responsivo y permite volver fácilmente al listado general..<br> • En el sistema los datos se presentan en un formato de "solo lectura" para el usuario final. |
+| Mockup| |
+
 ### MODULO MASCOTAS
 **Encargado:** Javier Rodríguez
 
