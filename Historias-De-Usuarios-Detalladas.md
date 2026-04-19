@@ -40,7 +40,7 @@
 | Nombre | Gestión de Directorio |
 | Resumen |Como administrador, quiero visualizar el listado de refugios para gestionar la red de apoyo.|
 | Criterios de Aceptación | • El sistema permite ingresar nombre, dirección y contacto <br> • El sistema valida campos obligatorios <br> • El sistema permite buscar refugios específicos por nombre mediante una barra de búsqueda. <br> • El directorio incluye un botón o enlace por cada registro para acceder a la edición o eliminación.<br> • En el sistema los datos se cargan de forma organizada y legible. |
-| Mockup| |
+| Mockup|<img width="1024" height="575" alt="HU05" src="https://github.com/user-attachments/assets/c1bc3b7c-dae0-40c2-ae9f-eace7f517c3c" />|
 
 ### HU06
 | Elemento | Descripción |
@@ -48,7 +48,7 @@
 | Nombre | Perfil Público del Refugio |
 | Resumen |Como usuario, quiero consultar la ficha técnica de un refugio para contactarlos.|
 | Criterios de Aceptación | • El sistema permite ingresar nombre, dirección y contacto <br> • El sistema valida campos obligatorios <br> • El sistema incluye una sección o galería con las mascotas asociadas a ese refugio en particular. <br> •El diseño del sistema es responsivo y permite volver fácilmente al listado general..<br> • En el sistema los datos se presentan en un formato de "solo lectura" para el usuario final. |
-| Mockup| |
+| Mockup|<img width="1024" height="575" alt="HU06" src="https://github.com/user-attachments/assets/08a33e85-8504-41be-ab18-d6d014880060" />|
 
 ### MODULO MASCOTAS
 **Encargado:** Javier Rodríguez
