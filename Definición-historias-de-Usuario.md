@@ -7,6 +7,15 @@
 | HU02 | Comentar Refugio| Como usuario quiero agregar comentarios a un refugio para compartir mi experiencia con otros usuarios  |Persona 1 | Persona 2 |
 | HU03 | Búsqueda de mascotas | Como usuario quiero buscar mascotas por tipo, edad o tamaño para encontrar una que se adapte a mis preferencias |Persona 1 | Persona 2 |
 
+### MODULO REFUGIO
+**Encargado:** Lucero Riaño Gómez
+ 
+| ID | Nombre | Resumen | Detallada | Revisada |
+| ------ | ------ | ------ | ------ | ------ | 
+| HU04 | Registro de Refugio | Como administrador quiero dar de alta nuevos refugios para integrarlos al sistema. | Persona 2 | Persona 3 |
+| HU05 | Gestión de Directorio | Como administrador quiero visualizar el listado de refugios para gestionar la red de apoyo. |Persona 2 | Persona 3 |
+| HU06 | Perfil Público del Refugio | Como usuario quiero consultar la ficha técnica de un refugio para contactarlos. |Persona 2 | Persona 3 |
+
 ### MODULO ADOPCIONES / ADMINISTRADOR
 **Encargado:** Sebastian Castañeda Bello
  
