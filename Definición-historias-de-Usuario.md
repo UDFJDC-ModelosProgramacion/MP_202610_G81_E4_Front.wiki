@@ -21,6 +21,6 @@
  
 | ID | Nombre | Resumen | Detallada | Revisada |
 | ------ | ------ | ------ | ------ | ------ | 
-| HU010 | Solicitar adopción | Como adoptante quiero solicitar la adopción de una mascota para iniciar el proceso de adopción | Persona 3 | Persona 1 |
-| HU11 | Gestionar solicitud de adopción | Como administrador de refugio quiero aprobar o rechazar solicitudes para asegurar una adopción responsable  |Persona 3 | Persona 1 |
-| HU12 | Supervisar solicitudes de adopción | Como administrador del sistema quiero supervisar todas las solicitudes para controlar el funcionamiento del sistema |Persona 3 | Persona 1 |
+| HU010 | Solicitar adopción | Como adoptante quiero solicitar la adopción de una mascota para iniciar el proceso de adopción | Persona 4   | Persona 1 |
+| HU11 | Gestionar solicitud de adopción | Como administrador de refugio quiero aprobar o rechazar solicitudes para asegurar una adopción responsable  |Persona 4 | Persona 1 |
+| HU12 | Supervisar solicitudes de adopción | Como administrador del sistema quiero supervisar todas las solicitudes para controlar el funcionamiento del sistema |Persona 4 | Persona 1 |
