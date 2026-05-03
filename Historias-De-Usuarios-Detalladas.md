@@ -44,10 +44,10 @@
 ### HU06
 | Elemento | Descripción |
 | :--- | :--- |
-| Nombre | Perfil Público del Refugio |
+| Nombre | Ver detalles del Refugio |
 | Resumen |Como usuario, quiero consultar la ficha técnica de un refugio para contactarlos.|
 | Criterios de Aceptación | • El sistema permite ingresar nombre, dirección y contacto <br> • El sistema valida campos obligatorios <br> • El sistema incluye una sección o galería con las mascotas asociadas a ese refugio en particular. <br> •El diseño del sistema es responsivo y permite volver fácilmente al listado general..<br> • En el sistema los datos se presentan en un formato de "solo lectura" para el usuario final. |
-| Mockup|<img width="1024" height="575" alt="HU06" src="https://github.com/user-attachments/assets/08a33e85-8504-41be-ab18-d6d014880060" />|
+| Mockup|<img width="431" height="535" alt="image" src="https://github.com/user-attachments/assets/f8d590bf-bc9f-479a-96f8-8b0ffc22044c" />|
 
 ### MODULO MASCOTAS
 **Encargado:** Javier Rodríguez
