@@ -21,7 +21,7 @@
 | Nombre | Búsqueda de mascotas |
 | Resumen |Como usuario quiero buscar mascotas por tipo, edad o tamaño para encontrar una que se adapte a mis preferencias  |
 | Criterios de Aceptación | • El sistema muestra una barra de búsqueda para ingresar criterios <br> • El usuario puede buscar por tipo de mascota (perro, gato, etc.) <br> • El usuario puede buscar por rango de edad <br> • El usuario puede buscar por tamaño (pequeño, mediano, grande) <br> • Al realizar la búsqueda, el sistema muestra una lista de mascotas que coinciden <br> • Si no hay resultados, el sistema muestra un mensaje indicando que no se encontraron mascotas|
-| Mockup|<img width="513" height="350" alt="image" src="https://github.com/user-attachments/assets/1a91322e-72cf-4d83-89a2-7e5621661d9a" />|
+| Mockup|<img width="505" height="330" alt="image" src="https://github.com/user-attachments/assets/47651f13-cbb6-4265-9bba-c84223351c92" />|
 
 ### MODULO REFUGIO
 **Encargado:** Lucero Riaño Gómez 
