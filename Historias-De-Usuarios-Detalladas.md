@@ -39,7 +39,7 @@
 | Nombre | Gestión de Directorio |
 | Resumen |Como administrador, quiero visualizar el listado de refugios para gestionar la red de apoyo.|
 | Criterios de Aceptación | • El sistema permite ingresar nombre, dirección y contacto <br> • El sistema valida campos obligatorios <br> • El sistema permite buscar refugios específicos por nombre mediante una barra de búsqueda. <br> • El directorio incluye un botón o enlace por cada registro para acceder a la edición o eliminación.<br> • En el sistema los datos se cargan de forma organizada y legible. |
-| Mockup|<img width="1024" height="575" alt="HU05" src="https://github.com/user-attachments/assets/c1bc3b7c-dae0-40c2-ae9f-eace7f517c3c" />|
+| Mockup|<img width="383" height="326" alt="image" src="https://github.com/user-attachments/assets/f5299bba-52c8-4ec2-937b-520f0143436d" />|
 
 ### HU06
 | Elemento | Descripción |
