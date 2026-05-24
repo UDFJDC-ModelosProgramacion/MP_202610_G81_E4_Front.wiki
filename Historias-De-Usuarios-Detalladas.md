@@ -21,9 +21,7 @@
 | Nombre | Registro de mascota |
 | Resumen | Como administrador de refugio quiero registrar nuevas mascotas en el sistema para ponerlas disponibles para adopción |
 | Criterios de Aceptación | • El sistema muestra un formulario para registrar una mascota <br> • El administrador puede ingresar nombre, especie, raza, edad y estado <br> • El sistema valida que el nombre no esté vacío <br> • El sistema valida que el estado sea válido (AVAILABLE, ADOPTED, PENDING) <br> • El usuario puede guardar la información mediante un botón <br> • El sistema almacena la mascota en la base de datos <br> • El sistema muestra un mensaje de confirmación al registrar la mascota |
-| Mockup|
-<img width="350" height="589" alt="WhatsApp Image 2026-05-24 at 8 41 24 AM" src="https://github.com/user-attachments/assets/1071a4ee-73bb-4231-86e8-87778995d79b" />
-|
+| Mockup|<img width="350" height="589" alt="WhatsApp Image 2026-05-24 at 8 41 24 AM" src="https://github.com/user-attachments/assets/1071a4ee-73bb-4231-86e8-87778995d79b" />|
 
 ### MODULO REFUGIO
 **Encargado:** Lucero Riaño Gómez 
