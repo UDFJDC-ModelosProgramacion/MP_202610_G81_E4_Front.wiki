@@ -18,10 +18,12 @@
 ### HU03
 | Elemento | Descripción |
 | :--- | :--- |
-| Nombre | Búsqueda de mascotas |
-| Resumen |Como usuario quiero buscar mascotas por tipo, edad o tamaño para encontrar una que se adapte a mis preferencias  |
-| Criterios de Aceptación | • El sistema muestra una barra de búsqueda para ingresar criterios <br> • El usuario puede buscar por tipo de mascota (perro, gato, etc.) <br> • El usuario puede buscar por rango de edad <br> • El usuario puede buscar por tamaño (pequeño, mediano, grande) <br> • Al realizar la búsqueda, el sistema muestra una lista de mascotas que coinciden <br> • Si no hay resultados, el sistema muestra un mensaje indicando que no se encontraron mascotas|
-| Mockup|<img width="505" height="330" alt="image" src="https://github.com/user-attachments/assets/47651f13-cbb6-4265-9bba-c84223351c92" />|
+| Nombre | Registro de mascota |
+| Resumen | Como administrador de refugio quiero registrar nuevas mascotas en el sistema para ponerlas disponibles para adopción |
+| Criterios de Aceptación | • El sistema muestra un formulario para registrar una mascota <br> • El administrador puede ingresar nombre, especie, raza, edad y estado <br> • El sistema valida que el nombre no esté vacío <br> • El sistema valida que el estado sea válido (AVAILABLE, ADOPTED, PENDING) <br> • El usuario puede guardar la información mediante un botón <br> • El sistema almacena la mascota en la base de datos <br> • El sistema muestra un mensaje de confirmación al registrar la mascota |
+| Mockup|
+<img width="350" height="589" alt="WhatsApp Image 2026-05-24 at 8 41 24 AM" src="https://github.com/user-attachments/assets/1071a4ee-73bb-4231-86e8-87778995d79b" />
+|
 
 ### MODULO REFUGIO
 **Encargado:** Lucero Riaño Gómez 
@@ -55,11 +57,10 @@
 ### HU07
 | Elemento | Descripción |
 | :--- | :--- |
-| Nombre | Registro de mascota |
-| Resumen | Como administrador de refugio quiero registrar nuevas mascotas en el sistema para ponerlas disponibles para adopción |
-| Criterios de Aceptación | • El sistema muestra un formulario para registrar una mascota <br> • El administrador puede ingresar nombre, especie, raza, edad y estado <br> • El sistema valida que el nombre no esté vacío <br> • El sistema valida que el estado sea válido (AVAILABLE, ADOPTED, PENDING) <br> • El usuario puede guardar la información mediante un botón <br> • El sistema almacena la mascota en la base de datos <br> • El sistema muestra un mensaje de confirmación al registrar la mascota |
-| Mockup |<img width="300" height="528" alt="img1" src="https://github.com/user-attachments/assets/8e66199d-93f9-47ad-ab85-2040256c32eb" />
-  |
+| Nombre | Eliminar Mascota|
+| Resumen | Quiero poder eliminar el registro de una mascota del sistema Para mantener actualizado el catálogo y remover perfiles creados por error o duplicados. |
+| Criterios de Aceptación | • Visualización del botón de eliminación <br> • Confirmación previa a la eliminación <br> •Eliminación exitosa|
+| Mockup | />|
 
 ---
 
