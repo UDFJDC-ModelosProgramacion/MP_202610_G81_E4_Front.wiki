@@ -5,7 +5,7 @@
 | ------ | ------ | ------ | ------ | ------ | 
 | HU01 | Agendar Prueba convivencia | Como usuario quiero agendar una prueba de convivencia con una mascota para evaluar su comportamiento| Persona 1 | Persona 2 |
 | HU02 | Comentar Refugio| Como usuario quiero agregar comentarios a un refugio para compartir mi experiencia con otros usuarios  |Persona 1 | Persona 2 |
-| HU03 | Búsqueda de mascotas | Como usuario quiero buscar mascotas por tipo, edad o tamaño para encontrar una que se adapte a mis preferencias |Persona 1 | Persona 2 |
+| HU03 | Registrar Mascota  | Como administrador de refugio quiero registrar nuevas mascotas en el sistema para ponerlas disponibles para adopción |Persona 1 | Persona 2 |
 
 ### MODULO REFUGIO
 **Encargado:** Lucero Riaño Gómez
